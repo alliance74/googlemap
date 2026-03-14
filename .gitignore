@@ -2,7 +2,6 @@
 *.mcworld
 
 # Environment files
-.env
 /.direnv
 
 # Build artifacts
@@ -11,7 +10,6 @@
 
 # IDE/editor files
 .idea/
-/.vscode/
 /*.swp
 *.iml
 *.suo
@@ -50,3 +48,9 @@ gen/
 /flake/*
 !/flake/flake.nix
 !/flake/flake.lock
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+.gitignore
+config.bat
+node_modules
